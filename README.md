@@ -503,3 +503,11 @@ Released under the [MIT License](LICENSE). Copyright © 2026 qiqi0126.
 ### Disclaimer
 
 This plugin sends real mouse, keyboard and clipboard input to the remote computer through a ToDesk session and may close the session window — it has real remote-control capability. Users must ensure they are authorized to operate the target computer and ToDesk session, comply with applicable law and authorization agreements, and are responsible for the results. The authors accept no liability for loss caused by misuse, stolen focus, remote Privacy Screen, network interruption, ToDesk version changes, data loss or any other cause. Validate in a test environment first and use it only in explicitly authorized sessions.
+
+---
+
+## 更多项目 · More Projects
+
+**qiqi0126** 持续发布 DeepSeek Harness 插件、Windows 桌面自动化、Agent 技能与独立游戏。浏览全部项目与中英双语介绍：[github.com/qiqi0126](https://github.com/qiqi0126)
+
+**qiqi0126** keeps shipping DeepSeek Harness plugins, Windows desktop automation, agent skills and indie games. Browse every project with bilingual docs at [github.com/qiqi0126](https://github.com/qiqi0126).
