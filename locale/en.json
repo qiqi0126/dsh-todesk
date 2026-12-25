@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ToDesk remote control",
+    "description": "Drive a remote computer through the ToDesk client: capture the session picture, click, type Chinese text, drag, scroll, sync the clipboard, and open or close sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}

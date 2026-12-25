@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ToDesk 远程控制",
+    "description": "通过 ToDesk 客户端操控远程电脑：截取会话画面、点击、输入中文、拖拽、滚轮、同步剪贴板，以及发起和结束连接。",
+    "detail": "docs/DETAIL.md"
+  }
+}
